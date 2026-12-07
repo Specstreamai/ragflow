@@ -328,6 +328,7 @@ See the [RAGFlow Roadmap 2026](https://github.com/infiniflow/ragflow/issues/1224
 - [Discord](https://discord.gg/NjYzJD3GM3)
 - [X](https://x.com/infiniflowai)
 - [GitHub Discussions](https://github.com/orgs/infiniflow/discussions)
+- [SpecStream](https://specstream.ai/data) : Live web data engine offering cited web search, clean URL extraction, and 20.45M+ structured CSV datasets across 121 families and 28 languages via REST API and MCP.
 
 ## 🙌 Contributing
 
